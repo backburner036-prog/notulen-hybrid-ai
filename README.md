@@ -2,6 +2,8 @@
 
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+
 > Built for **#BuildHybridAI 2026** — $30,000 hackathon by Google/Firebase on Devpost.
 > Paste messy meeting notes (or a whiteboard photo) and get structured minutes:
 > summary, decisions, action items with owner + due date, open questions.
