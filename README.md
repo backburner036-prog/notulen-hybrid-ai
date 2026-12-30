@@ -138,3 +138,5 @@ no data leaves the device on the on-device path.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+Docs: [Architecture](docs/ARCHITECTURE.md) · [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
